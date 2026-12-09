@@ -8,7 +8,7 @@
 
 ### Technical Lead · Backend & AI Systems
 
-- 🏗️ Technical Lead at **Avaya SMH**, the social media hub that connects Twitter/X, Facebook and Instagram to enterprise contact centers (Qatar Airways, Bank of Indonesia)
+- 🏗️ Technical Lead at **Avaya SMH**, the social media hub that connects Twitter/X, Facebook and Instagram to enterprise contact centers for big airlines and banks.
 - 🧠 7+ years building distributed, event-driven systems. Lately focused on **AI-native tooling**, RAG and LLM integration
 - 🔒 Side projects lean towards **privacy and local-first**: your data and your machine come first
 - ✍️ I write about system design, AWS and AI on [Medium](https://medium.com/@talrejarahul51) and [DEV](https://dev.to/rahul_talreja_946a8621542), and on Instagram as [@archwithrahul](https://www.instagram.com/archwithrahul/)
